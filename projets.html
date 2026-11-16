@@ -51,12 +51,12 @@
             <p>Des outils pour <strong>comprendre les sciences en les manipulant</strong> :
               mathématiques, chimie, physique et biologie, avec des graphiques, des animations et des exercices interactifs.
               Anciennement « Labo maths ».</p>
-            <ul class="features">
-              <li>Mathématiques : fonctions sinusoïdales (curseurs, ajustement automatique) et cours sur les exponentielles et logarithmes.</li>
-              <li>Chimie : hydrocarbures, colonne de distillation interactive, équilibrage des combustions, calcul d'énergie pas à pas.</li>
-              <li>Physique : énergie et thermodynamique, chute animée, premier et deuxième principes.</li>
-              <li>Biologie : génétique, échiquier de Punnett interactif, simulateur de F2, lecteur d'arbres généalogiques.</li>
-              <li>Diapos (bêta) : éditeur de diapositives dans le navigateur, avec formules, graphiques de fonctions et mode présentation.</li>
+            <ul class="features" data-live="labo-ifc">
+              <li data-subject="maths">Mathématiques : fonctions sinusoïdales (curseurs, ajustement automatique) et cours sur les exponentielles et logarithmes.</li>
+              <li data-subject="chimie">Chimie : hydrocarbures, colonne de distillation interactive, équilibrage des combustions, calcul d'énergie pas à pas.</li>
+              <li data-subject="physique">Physique : énergie et thermodynamique, chute animée, premier et deuxième principes.</li>
+              <li data-subject="biologie">Biologie : génétique, échiquier de Punnett interactif, simulateur de F2, lecteur d'arbres généalogiques.</li>
+              <li data-subject="outils">Diapos (bêta) : éditeur de diapositives dans le navigateur, avec formules, graphiques de fonctions et mode présentation.</li>
               <li>Pour chaque matière : générateur d'exercices avec indices et résolution pas à pas, pense-bête imprimable, thème clair et sombre ; sans installation, calculs testés automatiquement.</li>
             </ul>
             <ul class="tags">
@@ -132,6 +132,7 @@
   <footer>
     <div class="container">© <span id="year"></span> Kenny Wouters · Liège, Belgique</div>
   </footer>
+  <script src="assets/labo-ifc.js?v=1"></script>
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
