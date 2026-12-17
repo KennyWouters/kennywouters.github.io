@@ -1,6 +1,6 @@
 # Portfolio — Kenny Wouters
 
-Mon portfolio personnel : présentation, CV, projets et certificats.
+Mon portfolio personnel : présentation, CV, projets et certificats, en français et en anglais (`en/`).
 
 👉 https://kennywouters.github.io/
 

@@ -21,8 +21,11 @@
   <meta name="description" content="Portfolio de Kenny Wouters, basé à Liège : CV, projets et documents.">
   <link rel="preconnect" href="https://fonts.bunny.net">
   <link rel="stylesheet" href="https://fonts.bunny.net/css?family=inter:400,500,600|plus-jakarta-sans:600,700,800&display=swap">
-  <link rel="stylesheet" href="assets/style.css?v=8">
-  <script src="assets/theme.js?v=1"></script>
+  <link rel="stylesheet" href="assets/style.css?v=9">
+  <link rel="alternate" hreflang="fr" href="https://kennywouters.github.io/">
+  <link rel="alternate" hreflang="en" href="https://kennywouters.github.io/en/">
+  <script src="assets/lang.js?v=1"></script>
+  <script src="assets/theme.js?v=2"></script>
   <script data-goatcounter="https://exokayn.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -38,7 +41,13 @@
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
-      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Changer de thème"></button>
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Langue / Language">
+          <a href="index.html" hreflang="fr" lang="fr" aria-current="true">FR</a>
+          <a href="en/index.html" hreflang="en" lang="en">EN</a>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Changer de thème"></button>
+      </div>
     </div>
   </header>
 

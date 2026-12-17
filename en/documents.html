@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Documents — Kenny Wouters</title>
+  <meta name="description" content="Training certificates and certifications of Kenny Wouters.">
+  <link rel="preconnect" href="https://fonts.bunny.net">
+  <link rel="stylesheet" href="https://fonts.bunny.net/css?family=inter:400,500,600|plus-jakarta-sans:600,700,800&display=swap">
+  <link rel="stylesheet" href="../assets/style.css?v=9">
+  <link rel="alternate" hreflang="fr" href="https://kennywouters.github.io/documents.html">
+  <link rel="alternate" hreflang="en" href="https://kennywouters.github.io/en/documents.html">
+  <script src="../assets/lang.js?v=1"></script>
+  <script src="../assets/theme.js?v=2"></script>
+  <script data-goatcounter="https://exokayn.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="brand" href="index.html">Kenny Wouters</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cv.html">CV</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="documents.html" aria-current="page">Documents</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Langue / Language">
+          <a href="../documents.html" hreflang="fr" lang="fr">FR</a>
+          <a href="documents.html" hreflang="en" lang="en" aria-current="true">EN</a>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle theme"></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h1 class="page-title">Documents</h1>
+      <p class="lead">Training certificates and certifications. Click on a document to view it full size.</p>
+
+      <div class="docs">
+        <a class="doc" href="../documents/screening-technicien-maintenance-forem.jpg" data-pdf="../documents/screening-technicien-maintenance-forem.pdf">
+          <img src="../documents/screening-technicien-maintenance-forem.png" alt="Forem IT maintenance technician screening" loading="lazy">
+          <div>
+            <h3>IT maintenance technician screening</h3>
+            <p>Forem · 11/2025 · validated skills profile</p>
+            <span class="more">View →</span>
+          </div>
+        </a>
+        <a class="doc" href="../documents/udemy-csharp-angular-aspnet.jpg" data-pdf="../documents/udemy-csharp-angular-aspnet.pdf">
+          <img src="../documents/udemy-csharp-angular-aspnet.png" alt="Udemy certificate Learn C# Full Stack Development with Angular and ASP.NET" loading="lazy">
+          <div>
+            <h3>C# Full Stack Development with Angular and ASP.NET</h3>
+            <p>Udemy · 03/2025 · 20 hours</p>
+            <span class="more">View →</span>
+          </div>
+        </a>
+        <a class="doc" href="../documents/attestation-becode-junior-developer.jpg" data-pdf="../documents/attestation-becode-junior-developer.pdf">
+          <img src="../documents/attestation-becode-junior-developer.png" alt="BeCode Junior Developer certificate" loading="lazy">
+          <div>
+            <h3>Junior Developer</h3>
+            <p>BeCode Liège · 2024</p>
+            <span class="more">View →</span>
+          </div>
+        </a>
+        <a class="doc" href="../documents/cisco-it-essentials.jpg">
+          <img src="../documents/cisco-it-essentials-apercu.png" alt="Cisco IT Essentials: PC Hardware and Software" loading="lazy">
+          <div>
+            <h3>IT Essentials: PC Hardware and Software</h3>
+            <p>Cisco Networking Academy · Technobel · 02/2010</p>
+            <span class="more">View →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <dialog id="viewer" aria-label="Document preview">
+    <div class="viewer-bar">
+      <strong id="viewer-title"></strong>
+      <a id="viewer-pdf" href="#" download>Download PDF</a>
+      <button type="button" id="viewer-close" aria-label="Close">✕</button>
+    </div>
+    <div class="viewer-body"><img id="viewer-img" alt=""></div>
+  </dialog>
+
+  <footer>
+    <div class="container">© <span id="year"></span> Kenny Wouters · Liège, Belgium</div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Affiche le document dans une visionneuse plutôt que de l'ouvrir (ou le télécharger).
+    const viewer = document.getElementById("viewer");
+    const img = document.getElementById("viewer-img");
+    const pdf = document.getElementById("viewer-pdf");
+    document.querySelectorAll("a.doc").forEach(link => {
+      link.addEventListener("click", e => {
+        if (!viewer.showModal) return;
+        e.preventDefault();
+        const title = link.querySelector("h3").textContent;
+        document.getElementById("viewer-title").textContent = title;
+        img.src = link.getAttribute("href");
+        img.alt = title;
+        pdf.hidden = !link.dataset.pdf;
+        if (link.dataset.pdf) pdf.href = link.dataset.pdf;
+        viewer.showModal();
+      });
+    });
+    document.getElementById("viewer-close").addEventListener("click", () => viewer.close());
+    viewer.addEventListener("click", e => { if (e.target === viewer || e.target.classList.contains("viewer-body")) viewer.close(); });
+    viewer.addEventListener("close", () => { img.removeAttribute("src"); });
+  </script>
+</body>
+</html>

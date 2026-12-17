@@ -86,6 +86,19 @@ nav ul { list-style: none; display: flex; gap: 6px; margin: 0; padding: 0; }
   cursor: pointer;
 }
 .theme-toggle:hover { background: var(--accent-soft); color: var(--accent); }
+/* Outils en haut à droite : sélecteur de langue FR | EN et bouton de thème */
+.header-tools { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.lang-switch {
+  display: flex; gap: 2px; height: 38px; padding: 3px;
+  border: 1px solid var(--border); border-radius: 10px; background: var(--surface);
+}
+.lang-switch a {
+  display: flex; align-items: center; padding: 0 9px; border-radius: 7px;
+  font-size: .8rem; font-weight: 600; letter-spacing: .04em;
+  color: var(--muted); text-decoration: none;
+}
+.lang-switch a:hover { color: var(--text); background: var(--accent-soft); }
+.lang-switch a[aria-current] { color: var(--accent); background: var(--accent-soft); }
 nav a {
   display: block;
   padding: 8px 14px;
@@ -192,7 +205,10 @@ footer {
   header .container { height: auto; flex-direction: column; padding-top: 12px; padding-bottom: 12px; gap: 8px; }
   header .container { position: relative; }
   nav { margin-left: 0; }
-  .theme-toggle { position: absolute; top: 8px; right: 16px; width: 34px; height: 34px; }
+  .brand { align-self: flex-start; }
+  .header-tools { position: absolute; top: 8px; right: 16px; gap: 6px; }
+  .theme-toggle { width: 34px; height: 34px; }
+  .lang-switch { height: 34px; }
   nav { width: 100%; }
   nav ul { flex-wrap: wrap; justify-content: center; gap: 0; }
   nav a { padding: 6px 7px; font-size: .88rem; }
@@ -321,7 +337,7 @@ a.card h3 { color: var(--accent); }
     --border: #d5dcda;
   }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  header, footer, .actions, .no-print, .theme-toggle { display: none !important; }
+  header, footer, .actions, .no-print, .header-tools { display: none !important; }
   .print-only { display: inline; }
 
   body { background: #fff; color: var(--text); font-size: 10pt; line-height: 1.4; }

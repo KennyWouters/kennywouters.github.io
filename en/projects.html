@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Kenny Wouters</title>
+  <meta name="description" content="Development projects by Kenny Wouters.">
+  <link rel="preconnect" href="https://fonts.bunny.net">
+  <link rel="stylesheet" href="https://fonts.bunny.net/css?family=inter:400,500,600|plus-jakarta-sans:600,700,800&display=swap">
+  <link rel="stylesheet" href="../assets/style.css?v=9">
+  <link rel="alternate" hreflang="fr" href="https://kennywouters.github.io/projets.html">
+  <link rel="alternate" hreflang="en" href="https://kennywouters.github.io/en/projects.html">
+  <script src="../assets/lang.js?v=1"></script>
+  <script src="../assets/theme.js?v=2"></script>
+  <script data-goatcounter="https://exokayn.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="brand" href="index.html">Kenny Wouters</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cv.html">CV</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="documents.html">Documents</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Langue / Language">
+          <a href="../projets.html" hreflang="fr" lang="fr">FR</a>
+          <a href="projects.html" hreflang="en" lang="en" aria-current="true">EN</a>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle theme"></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h1 class="page-title">My projects</h1>
+      <p class="lead strong">Applications I have designed and built.</p>
+
+      <div class="projects">
+
+        <article class="project">
+          <div class="project-visual" style="background:#e9e8e4">
+            <img src="../projets/ecritoire-logo.svg" alt="Écritoire logo">
+          </div>
+          <div class="project-body">
+            <h2>Écritoire <span class="status">Live</span></h2>
+            <p class="meta"><span>Desktop app suite</span><span>Personal project</span></p>
+            <p>Three apps for <strong>writing</strong>, each with its own purpose: Plume for the blog, Encre for the book,
+              Carnet for everyday life. They share their settings and pass texts to each other, but each one installs and
+              works on its own. Everything stays on the computer: no account, no subscription, no server.</p>
+            <ul class="features">
+              <li>Plume: live-rendered Markdown blog editor, preview in the blog's style and one-click publishing.</li>
+              <li>Encre: write a book in chapters and scenes, reorderable outline, versions saved automatically.</li>
+              <li>Carnet: keyboard-driven bullet journal (day, month, future, collections, habits, mood), encrypted lock.</li>
+              <li>Offline French spelling and grammar checkers, interface in French or English.</li>
+              <li>Shared foundation (monorepo), common visual identity, installers and updates for each app.</li>
+            </ul>
+            <ul class="tags">
+              <li>Electron</li><li>JavaScript</li><li>Tiptap</li><li>Vite</li><li>Node test</li><li>Cloudflare Pages</li>
+            </ul>
+            <div class="actions">
+              <a class="btn" href="https://ecritoire-apps.pages.dev/" target="_blank" rel="noopener">Visit the site</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-visual" style="background:#e9e8e4">
+            <img src="../projets/labo-ifc-logo.svg" alt="Labo IFC logo">
+          </div>
+          <div class="project-body">
+            <h2>Labo IFC <span class="status">Live</span></h2>
+            <p class="meta"><span>Interactive educational website</span><span>Personal project</span></p>
+            <p>Tools to <strong>understand science by playing with it</strong>:
+              mathematics, chemistry, physics and biology, with graphs, animations and interactive exercises (in French).
+              Formerly “Labo maths”.</p>
+            <ul class="features">
+              <li>Mathematics: sinusoidal functions (sliders, automatic fitting) and lessons on exponentials and logarithms.</li>
+              <li>Chemistry: hydrocarbons, interactive distillation column, balancing combustion equations, step-by-step energy calculations.</li>
+              <li>Physics: energy and thermodynamics, animated free fall, first and second laws.</li>
+              <li>Biology: genetics, interactive Punnett square, F2 simulator, family tree reader.</li>
+              <li>Slides (beta): in-browser slide editor with formulas, function graphs and presentation mode.</li>
+              <li>For each subject: exercise generator with hints and step-by-step solutions, printable cheat sheet, light and dark theme; no installation, calculations tested automatically.</li>
+            </ul>
+            <ul class="tags">
+              <li>JavaScript</li><li>KaTeX</li><li>Plotly</li><li>math.js</li><li>Node test</li><li>GitHub Pages</li>
+            </ul>
+            <div class="actions">
+              <a class="btn" href="https://labo-ifc.github.io/" target="_blank" rel="noopener">Open the site</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-visual" style="background:#111">
+            <img src="../projets/be-skate-logo.png" alt="BE Skate logo">
+          </div>
+          <div class="project-body">
+            <h2>BE Skate <span class="status">Live</span></h2>
+            <p class="meta"><span>Mobile web app (PWA)</span><span>Personal project</span></p>
+            <p>An app to progress at skateboarding at your own pace and ride with your friends.
+              Designed phone-first, it installs in one tap from the browser.</p>
+            <ul class="features">
+              <li>Progression across 97 tricks, with clear steps and a level for each one.</li>
+              <li>Timed warm-up routines and statistics.</li>
+              <li>Game of SKATE with friends, with the app as referee.</li>
+              <li>Sessions and events, messaging with notifications.</li>
+            </ul>
+            <ul class="tags">
+              <li>React Native</li><li>Expo</li><li>Supabase</li><li>PWA</li><li>Cloudflare Pages</li><li>Jest</li>
+            </ul>
+            <div class="actions">
+              <a class="btn" href="https://skateapp.pages.dev/presentation" target="_blank" rel="noopener">See the presentation</a>
+              <a class="btn secondary" href="https://skateapp.pages.dev/" target="_blank" rel="noopener">Open the app</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project upcoming">
+          <div class="project-body">
+            <p>More projects coming soon…</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> Kenny Wouters · Liège, Belgium</div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
