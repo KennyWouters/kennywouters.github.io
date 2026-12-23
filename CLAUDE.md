@@ -6,7 +6,7 @@ Site vitrine personnel, en français et en anglais (`en/`, une traduction par pa
 
 - « Plan isométrique » : référence aux plans de tuyauterie, bleu et orange, polices Barlow. L'élément fort est le tracé du parcours (`assets/route.js`) ; le reste demeure sobre. CSS simple, pas de Tailwind (site sans build).
 - Orange : `--second` pour les traits, `--second-text` (plus foncé en thème clair) pour du texte, sinon le contraste est insuffisant.
-- Page Projets : sections « En ligne » et « En cours », capture 16/9 en `.webp` et logo dans `projets/` ; les projets n'apparaissent pas sur l'accueil (choix du 2026-12-23), seulement un bouton vers la page.
+- Page Projets : sections « En ligne » et « En cours », capture 16/9 en `.webp` et logo dans `projets/` ; nom au-dessus de la capture, technologies et boutons dessous, description à droite ; les projets n'apparaissent pas sur l'accueil (choix du 2026-12-23), seulement un bouton vers la page.
 
 ## Carte Labo IFC (projets.html)
 

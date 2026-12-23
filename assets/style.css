@@ -342,20 +342,32 @@ a.card h3 { color: var(--accent); }
 
 /* Projets */
 .projects { display: grid; gap: 56px; }
-.project { display: grid; grid-template-columns: 1.15fr 1fr; gap: 36px; align-items: start; scroll-margin-top: 80px; }
-.project-body h3 { display: flex; align-items: center; gap: 12px; margin: 0 0 4px; font-size: 1.8rem; }
+/* Nom au-dessus de la capture, technologies et boutons dessous, description à droite */
+.project {
+  display: grid; grid-template-columns: 1.15fr 1fr; grid-template-rows: auto auto 1fr;
+  grid-template-areas: "name name" "shot body" "links body";
+  gap: 16px 36px; align-items: start; scroll-margin-top: 80px;
+}
+.project h3 { grid-area: name; display: flex; align-items: center; gap: 12px; margin: 0; font-size: 1.8rem; }
+.project .shot { grid-area: shot; }
 .project-logo { width: 40px; height: 40px; object-fit: contain; }
+.project-body { grid-area: body; }
 .project-body p { margin: 0 0 12px; }
 .project-body .state { margin: 0; }
 .project-body .kind { color: var(--muted); }
-.project-body ul.features { margin: 0 0 16px; padding-left: 20px; }
+.project-body ul.features { margin: 0; padding-left: 20px; }
 .project-body ul.features li { margin-bottom: 4px; }
 .project-body ul.features li::marker { color: var(--second); }
+.project-links { grid-area: links; }
+.project-links .actions { margin-top: 16px; }
 .in-progress .project { grid-template-columns: 1fr 1.6fr; }
-.in-progress .project-body h3 { font-size: 1.5rem; }
+.in-progress .project h3 { font-size: 1.5rem; }
 
 @media (max-width: 760px) {
-  .project, .in-progress .project { grid-template-columns: 1fr; gap: 18px; }
+  .project, .in-progress .project {
+    grid-template-columns: 1fr; grid-template-rows: none;
+    grid-template-areas: "name" "shot" "body" "links";
+  }
 }
 
 /* Impression (CV en PDF) : fond blanc, accent bleu, tient sur deux pages A4 */
