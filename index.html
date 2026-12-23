@@ -21,7 +21,7 @@
   <meta name="description" content="Portfolio de Kenny Wouters, basé à Liège : CV, projets et documents.">
   <link rel="preconnect" href="https://fonts.bunny.net">
   <link rel="stylesheet" href="https://fonts.bunny.net/css?family=barlow:400,500,600,700|barlow-semi-condensed:600,700&display=swap">
-  <link rel="stylesheet" href="assets/style.css?v=12">
+  <link rel="stylesheet" href="assets/style.css?v=13">
   <link rel="alternate" hreflang="fr" href="https://kennywouters.github.io/">
   <link rel="alternate" hreflang="en" href="https://kennywouters.github.io/en/">
   <script src="assets/lang.js?v=1"></script>
@@ -54,7 +54,14 @@
   <main>
     <div class="container">
       <section class="hero">
-        <h1>Kenny Wouters</h1>
+        <h1 class="visually-hidden">Kenny Wouters</h1>
+        <!-- Emplacement de la photo : remplacer tout le bloc <svg class="portrait"> par
+             <img class="portrait" src="assets/portrait.webp" alt="Portrait de Kenny Wouters" width="480" height="480"> -->
+        <svg class="portrait" viewBox="0 0 240 240" aria-hidden="true">
+          <circle class="portrait-line" cx="120" cy="92" r="42"/>
+          <path class="portrait-line" d="M36 240c0-52 36-84 84-84s84 32 84 84"/>
+          <path class="portrait-axis" d="M120 14v212M52 92h136"/>
+        </svg>
         <div class="intro">
           <p>Basé à Liège, en Belgique. Après un parcours en informatique, en développement web,
             en industrie et en logistique, je suis actuellement en reprise d'études et
