@@ -20,8 +20,8 @@
   <title>Kenny Wouters — Portfolio</title>
   <meta name="description" content="Portfolio of Kenny Wouters, based in Liège: CV, projects and documents.">
   <link rel="preconnect" href="https://fonts.bunny.net">
-  <link rel="stylesheet" href="https://fonts.bunny.net/css?family=inter:400,500,600|plus-jakarta-sans:600,700,800&display=swap">
-  <link rel="stylesheet" href="../assets/style.css?v=9">
+  <link rel="stylesheet" href="https://fonts.bunny.net/css?family=barlow:400,500,600,700|barlow-semi-condensed:600,700&display=swap">
+  <link rel="stylesheet" href="../assets/style.css?v=10">
   <link rel="alternate" hreflang="fr" href="https://kennywouters.github.io/">
   <link rel="alternate" hreflang="en" href="https://kennywouters.github.io/en/">
   <script src="../assets/lang.js?v=1"></script>
@@ -54,43 +54,59 @@
   <main>
     <div class="container">
       <section class="hero">
-        <div class="avatar" aria-hidden="true">KW</div>
-        <div>
-          <h1>Kenny Wouters</h1>
+        <h1>Kenny Wouters</h1>
+        <div class="intro">
           <p>Based in Liège, Belgium. After a background in IT, web development,
             industry and logistics, I am currently back in school and
             looking for a job outside my class hours.</p>
-          <p class="availability"><strong>Availability:</strong> Wednesdays, weekends, school holidays and public holidays.</p>
+          <p><strong>Availability:</strong> Wednesdays, weekends, school holidays and public holidays.</p>
+        </div>
+        <div class="actions">
+          <a class="btn" href="cv.html">View my CV</a>
+          <a class="btn secondary" href="contact.html">Contact me</a>
         </div>
       </section>
 
-      <div class="actions">
-        <a class="btn" href="cv.html">View my CV</a>
-        <a class="btn secondary" href="projects.html">My projects</a>
-        <a class="btn secondary" href="contact.html">Contact me</a>
-      </div>
+      <section class="route" aria-labelledby="route-title">
+        <h2 id="route-title">My background</h2>
+        <!-- Sur grand écran, assets/route.js dessine la ligne de tuyauterie à partir de cette liste -->
+        <ol class="pipe" id="route-steps">
+          <li><a href="it-essentials.html"><span class="date">2010</span> <span class="name">Cisco IT Essentials</span> <span class="place">Technobel</span></a></li>
+          <li><a href="saint-luc.html"><span class="date">2011 – 2013</span> <span class="name">IT technician</span> <span class="place">ESA Saint-Luc Liège</span></a></li>
+          <li><a href="temp-work.html"><span class="date">2018 – 2026</span> <span class="name">Logistics</span> <span class="place">Temporary assignments</span></a></li>
+          <li><a href="piping.html"><span class="date">2021 – 2022</span> <span class="name">Industrial piping</span> <span class="place">Technifutur / Fabricom</span></a></li>
+          <li><a href="becode.html"><span class="date">2024</span> <span class="name">Developer training</span> <span class="place">BeCode</span></a></li>
+          <li><a href="roggemans.html"><span class="date">2024</span> <span class="name">.NET / Blazor internship</span> <span class="place">Roggemans Development</span></a></li>
+          <li><a href="cv.html"><span class="date">Since 2025</span> <span class="name">Back in school</span> <span class="place">CESS</span></a></li>
+        </ol>
+        <script src="../assets/route.js?v=1"></script>
+      </section>
 
-      <h2>My background</h2>
-      <div class="grid">
-        <a class="card" href="becode.html">
-          <h3>Web developer training</h3>
-          <p>BeCode · Full Stack, Junior Developer certificate</p>
+      <h2>Projects</h2>
+      <div class="previews">
+        <a class="preview" href="projects.html#ecritoire">
+          <img class="shot" src="../projets/ecritoire.webp" alt="Plume, the blog editor from Écritoire" width="1000" height="563" loading="lazy">
+          <h3>Écritoire</h3>
+          <p class="state">Live</p>
+          <p>Four desktop apps for writing: a blog, a book, a journal, a thesis.</p>
         </a>
-        <a class="card" href="roggemans.html">
-          <h3>Web developer internship</h3>
-          <p>Roggemans Development · .NET, Blazor, Azure</p>
+        <a class="preview" href="projects.html#labo-ifc">
+          <img class="shot" src="../projets/labo-ifc.webp" alt="Sinusoidal functions in Labo IFC" width="1000" height="563" loading="lazy">
+          <h3>Labo IFC</h3>
+          <p class="state">Live</p>
+          <p>Tools to understand science by playing with it (in French).</p>
         </a>
-        <a class="card" href="piping.html">
-          <h3>Industrial piping</h3>
-          <p>Technifutur / Fabricom · drawings, preparation, TIG welding</p>
+        <a class="preview" href="projects.html#be-skate">
+          <img class="shot" src="../projets/be-skate.webp" alt="BE Skate presentation page" width="1000" height="563" loading="lazy">
+          <h3>BE Skate</h3>
+          <p class="state">Live</p>
+          <p>An app to progress at skateboarding and ride with your friends.</p>
         </a>
-        <a class="card" href="saint-luc.html">
-          <h3>IT technician</h3>
-          <p>ESA Saint-Luc Liège · IT equipment, network, user support</p>
-        </a>
-        <a class="card" href="temp-work.html">
-          <h3>Logistics</h3>
-          <p>Temporary assignments · mail sorting, order picking, warehousing</p>
+        <a class="preview" href="projects.html#wyrmling">
+          <img class="shot" src="../projets/wyrmling.webp" alt="Dragon and care panel in wyrmling" width="1000" height="563" loading="lazy">
+          <h3>wyrmling</h3>
+          <p class="state">Version 0.2.0, download coming soon</p>
+          <p>A little dragon to raise, living at the bottom of the screen.</p>
         </a>
       </div>
 
@@ -99,6 +115,10 @@
         <li>C# / .NET</li>
         <li>Blazor</li>
         <li>Angular</li>
+        <li>JavaScript</li>
+        <li>Electron</li>
+        <li>React Native</li>
+        <li>Godot</li>
         <li>SQL / DBMS</li>
         <li>Azure</li>
         <li>AWS Cloud Practitioner</li>

@@ -20,8 +20,8 @@
   <title>Kenny Wouters — Portfolio</title>
   <meta name="description" content="Portfolio de Kenny Wouters, basé à Liège : CV, projets et documents.">
   <link rel="preconnect" href="https://fonts.bunny.net">
-  <link rel="stylesheet" href="https://fonts.bunny.net/css?family=inter:400,500,600|plus-jakarta-sans:600,700,800&display=swap">
-  <link rel="stylesheet" href="assets/style.css?v=9">
+  <link rel="stylesheet" href="https://fonts.bunny.net/css?family=barlow:400,500,600,700|barlow-semi-condensed:600,700&display=swap">
+  <link rel="stylesheet" href="assets/style.css?v=10">
   <link rel="alternate" hreflang="fr" href="https://kennywouters.github.io/">
   <link rel="alternate" hreflang="en" href="https://kennywouters.github.io/en/">
   <script src="assets/lang.js?v=1"></script>
@@ -54,52 +54,72 @@
   <main>
     <div class="container">
       <section class="hero">
-        <div class="avatar" aria-hidden="true">KW</div>
-        <div>
-          <h1>Kenny Wouters</h1>
+        <h1>Kenny Wouters</h1>
+        <div class="intro">
           <p>Basé à Liège, en Belgique. Après un parcours en informatique, en développement web,
             en industrie et en logistique, je suis actuellement en reprise d'études et
             je recherche un emploi en dehors de mes heures de cours.</p>
-          <p class="availability"><strong>Disponibilité :</strong> mercredis, week-ends, vacances et jours fériés.</p>
+          <p><strong>Disponibilité :</strong> mercredis, week-ends, vacances et jours fériés.</p>
+        </div>
+        <div class="actions">
+          <a class="btn" href="cv.html">Voir mon CV</a>
+          <a class="btn secondary" href="contact.html">Me contacter</a>
         </div>
       </section>
 
-      <div class="actions">
-        <a class="btn" href="cv.html">Voir mon CV</a>
-        <a class="btn secondary" href="projets.html">Mes projets</a>
-        <a class="btn secondary" href="contact.html">Me contacter</a>
-      </div>
+      <section class="route" aria-labelledby="route-title">
+        <h2 id="route-title">Mon parcours</h2>
+        <!-- Sur grand écran, assets/route.js dessine la ligne de tuyauterie à partir de cette liste -->
+        <ol class="pipe" id="route-steps">
+          <li><a href="it-essentials.html"><span class="date">2010</span> <span class="name">Cisco IT Essentials</span> <span class="place">Technobel</span></a></li>
+          <li><a href="saint-luc.html"><span class="date">2011 – 2013</span> <span class="name">Technicien informatique</span> <span class="place">ESA Saint-Luc Liège</span></a></li>
+          <li><a href="interim.html"><span class="date">2018 – 2026</span> <span class="name">Logistique</span> <span class="place">Missions intérim</span></a></li>
+          <li><a href="tuyauterie.html"><span class="date">2021 – 2022</span> <span class="name">Tuyauterie industrielle</span> <span class="place">Technifutur / Fabricom</span></a></li>
+          <li><a href="becode.html"><span class="date">2024</span> <span class="name">Formation développeur</span> <span class="place">BeCode</span></a></li>
+          <li><a href="roggemans.html"><span class="date">2024</span> <span class="name">Stage .NET / Blazor</span> <span class="place">Roggemans Development</span></a></li>
+          <li><a href="cv.html"><span class="date">Depuis 2025</span> <span class="name">Reprise d'études</span> <span class="place">CESS</span></a></li>
+        </ol>
+        <script src="assets/route.js?v=1"></script>
+      </section>
 
-      <h2>Mon parcours</h2>
-      <div class="grid">
-        <a class="card" href="becode.html">
-          <h3>Formation développeur web</h3>
-          <p>BeCode · Full Stack, attestation Junior Developer</p>
+      <h2>Projets</h2>
+      <div class="previews">
+        <a class="preview" href="projets.html#ecritoire">
+          <img class="shot" src="projets/ecritoire.webp" alt="Plume, l'éditeur de blog d'Écritoire" width="1000" height="563" loading="lazy">
+          <h3>Écritoire</h3>
+          <p class="state">En ligne</p>
+          <p>Quatre applications de bureau pour écrire : un blog, un livre, un journal, un mémoire.</p>
         </a>
-        <a class="card" href="roggemans.html">
-          <h3>Stage développeur web</h3>
-          <p>Roggemans Development · .NET, Blazor, Azure</p>
+        <a class="preview" href="projets.html#labo-ifc">
+          <img class="shot" src="projets/labo-ifc.webp" alt="Fonctions sinusoïdales dans Labo IFC" width="1000" height="563" loading="lazy">
+          <h3>Labo IFC</h3>
+          <p class="state">En ligne</p>
+          <p>Des outils pour comprendre les sciences en les manipulant.</p>
         </a>
-        <a class="card" href="tuyauterie.html">
-          <h3>Tuyauterie industrielle</h3>
-          <p>Technifutur / Fabricom · plans, préparation, soudure TIG</p>
+        <a class="preview" href="projets.html#be-skate">
+          <img class="shot" src="projets/be-skate.webp" alt="Présentation de BE Skate" width="1000" height="563" loading="lazy">
+          <h3>BE Skate</h3>
+          <p class="state">En ligne</p>
+          <p>Une application pour progresser en skate et rouler avec ses amis.</p>
         </a>
-        <a class="card" href="saint-luc.html">
-          <h3>Technicien informatique</h3>
-          <p>ESA Saint-Luc Liège · parc informatique, réseau, assistance</p>
-        </a>
-        <a class="card" href="interim.html">
-          <h3>Logistique</h3>
-          <p>Missions intérim · tri postal, préparation de commandes, magasinage</p>
+        <a class="preview" href="projets.html#wyrmling">
+          <img class="shot" src="projets/wyrmling.webp" alt="Dragon et panneau de soins de wyrmling" width="1000" height="563" loading="lazy">
+          <h3>wyrmling</h3>
+          <p class="state">Version 0.2.0, téléchargement bientôt disponible</p>
+          <p>Un petit dragon à élever, qui vit en bas de l'écran.</p>
         </a>
       </div>
 
       <h2>Compétences</h2>
       <ul class="tags">
-        <li>C# / .NET</li>
+        <li>C# / .NET</li>
         <li>Blazor</li>
         <li>Angular</li>
-        <li>SQL / SGBD</li>
+        <li>JavaScript</li>
+        <li>Electron</li>
+        <li>React Native</li>
+        <li>Godot</li>
+        <li>SQL / SGBD</li>
         <li>Azure</li>
         <li>AWS Cloud Practitioner</li>
         <li>Maintenance matériel &amp; réseau</li>

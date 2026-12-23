@@ -6,8 +6,8 @@
   <title>Projets — Kenny Wouters</title>
   <meta name="description" content="Projets de développement réalisés par Kenny Wouters.">
   <link rel="preconnect" href="https://fonts.bunny.net">
-  <link rel="stylesheet" href="https://fonts.bunny.net/css?family=inter:400,500,600|plus-jakarta-sans:600,700,800&display=swap">
-  <link rel="stylesheet" href="assets/style.css?v=9">
+  <link rel="stylesheet" href="https://fonts.bunny.net/css?family=barlow:400,500,600,700|barlow-semi-condensed:600,700&display=swap">
+  <link rel="stylesheet" href="assets/style.css?v=10">
   <link rel="alternate" hreflang="fr" href="https://kennywouters.github.io/projets.html">
   <link rel="alternate" hreflang="en" href="https://kennywouters.github.io/en/projects.html">
   <script src="assets/lang.js?v=1"></script>
@@ -42,98 +42,94 @@
       <h1 class="page-title">Mes projets</h1>
       <p class="lead strong">Les applications que j'ai conçues et développées.</p>
 
+      <!--
+        Pour ajouter un projet : copier un bloc <article class="project"> ... </article> dans la bonne section
+        (le plus récent en premier) et remplacer le contenu. La capture (16/9, .webp) et le logo vont dans projets/.
+        Chaque projet est aussi sur l'accueil (index.html, bloc .previews), et les deux pages existent en anglais dans en/.
+      -->
+
+      <h2>En ligne</h2>
       <div class="projects">
-
-        <!--
-          Pour ajouter un projet : copier un bloc <article class="project"> ... </article>,
-          le coller au-dessus (le plus récent en premier) et remplacer le contenu.
-          Le logo ou la capture va dans le dossier projets/.
-        -->
-
-        <article class="project">
-          <div class="project-visual" style="background:#e9e8e4">
-            <img src="projets/ecritoire-logo.svg" alt="Logo Écritoire">
-          </div>
+        <article class="project" id="ecritoire">
+          <img class="shot" src="projets/ecritoire.webp" alt="Plume, l'éditeur de blog d'Écritoire" width="1000" height="563" loading="lazy">
           <div class="project-body">
-            <h2>Écritoire <span class="status">En ligne</span></h2>
-            <p class="meta"><span>Suite d'applications de bureau</span><span>Projet personnel</span></p>
-            <p>Trois applications pour <strong>écrire</strong>, chacune à sa place : Plume pour le blog, Encre pour le livre,
-              Carnet pour le quotidien. Elles partagent leurs réglages et se passent des textes, mais chacune s'installe et
-              fonctionne seule. Tout reste sur l'ordinateur : pas de compte, pas d'abonnement, pas de serveur.</p>
+            <h3><img class="project-logo" src="projets/ecritoire-logo.svg" alt="" width="40" height="40">Écritoire</h3>
+            <p class="state">En ligne</p>
+            <p class="kind">Suite d'applications de bureau, projet personnel</p>
+            <p>Quatre applications pour écrire, chacune à sa place. Elles partagent leurs réglages et se passent des textes, mais chacune s'installe et fonctionne seule. Tout reste sur l'ordinateur : pas de compte, pas d'abonnement, pas de serveur.</p>
             <ul class="features">
-              <li>Plume : éditeur de blog Markdown en rendu direct, aperçu dans le style du blog et publication en un clic.</li>
-              <li>Encre : écriture d'un livre par chapitres et scènes, plan réorganisable, versions gardées automatiquement.</li>
-              <li>Carnet : bullet journal au clavier (jour, mois, futur, collections, habitudes, humeur), verrou chiffré.</li>
-              <li>Correcteurs d'orthographe et de grammaire du français hors ligne, interface en français ou en anglais.</li>
-              <li>Socle commun (monorepo), identité visuelle partagée, installateurs et mises à jour pour chaque appli.</li>
+              <li><strong>Plume</strong>, pour un blog : rendu direct, aperçu dans le style du blog, publication en un clic.</li>
+              <li><strong>Encre</strong>, pour un livre : chapitres et scènes, plan réorganisable, versions automatiques.</li>
+              <li><strong>Carnet</strong>, pour le quotidien : bullet journal au clavier, verrou chiffré.</li>
+              <li><strong>Mémoire</strong>, pour un TFE ou un mémoire : citations, bibliographie et export en PDF ou .odt.</li>
             </ul>
-            <ul class="tags">
-              <li>Electron</li><li>JavaScript</li><li>Tiptap</li><li>Vite</li><li>Node test</li><li>Cloudflare Pages</li>
-            </ul>
+            <ul class="tags"><li>Electron</li><li>JavaScript</li><li>Tiptap</li><li>Vite</li><li>Node test</li><li>Cloudflare Pages</li></ul>
             <div class="actions">
               <a class="btn" href="https://ecritoire-apps.pages.dev/" target="_blank" rel="noopener">Voir le site</a>
             </div>
           </div>
         </article>
 
-        <article class="project">
-          <div class="project-visual" style="background:#e9e8e4">
-            <img src="projets/labo-ifc-logo.svg" alt="Logo Labo IFC">
-          </div>
+        <article class="project" id="labo-ifc">
+          <img class="shot" src="projets/labo-ifc.webp" alt="Fonctions sinusoïdales dans Labo IFC" width="1000" height="563" loading="lazy">
           <div class="project-body">
-            <h2>Labo IFC <span class="status">En ligne</span></h2>
-            <p class="meta"><span>Site web éducatif interactif</span><span>Projet personnel</span></p>
-            <p>Des outils pour <strong>comprendre les sciences en les manipulant</strong> :
-              mathématiques, chimie, physique et biologie, avec des graphiques, des animations et des exercices interactifs.
-              Anciennement « Labo maths ».</p>
+            <h3><img class="project-logo" src="projets/labo-ifc-logo.svg" alt="" width="40" height="40">Labo IFC</h3>
+            <p class="state">En ligne</p>
+            <p class="kind">Site web éducatif interactif, projet personnel</p>
+            <p>Des outils pour comprendre les sciences en les manipulant, avec des graphiques, des animations et des exercices corrigés pas à pas.</p>
             <ul class="features" data-live="labo-ifc">
-              <li data-subject="maths">Mathématiques : fonctions sinusoïdales (curseurs, ajustement automatique) et cours sur les exponentielles et logarithmes.</li>
-              <li data-subject="chimie">Chimie : hydrocarbures, colonne de distillation interactive, équilibrage des combustions, calcul d'énergie pas à pas.</li>
-              <li data-subject="physique">Physique : énergie et thermodynamique, chute animée, premier et deuxième principes.</li>
-              <li data-subject="biologie">Biologie : génétique, échiquier de Punnett interactif, simulateur de F2, lecteur d'arbres généalogiques.</li>
-              <li data-subject="outils">Diapos (bêta) : éditeur de diapositives dans le navigateur, avec formules, graphiques de fonctions et mode présentation.</li>
-              <li>Pour chaque matière : générateur d'exercices avec indices et résolution pas à pas, pense-bête imprimable, thème clair et sombre ; sans installation, calculs testés automatiquement.</li>
+              <li data-subject="maths"><strong>Mathématiques</strong> : fonctions sinusoïdales, exponentielles et logarithmes</li>
+              <li data-subject="chimie"><strong>Chimie</strong> : hydrocarbures</li>
+              <li data-subject="physique"><strong>Physique</strong> : énergie et thermodynamique</li>
+              <li data-subject="biologie"><strong>Biologie</strong> : génétique</li>
+              <li data-subject="outils"><strong>Outils</strong> : diapos (bêta)</li>
             </ul>
-            <ul class="tags">
-              <li>JavaScript</li><li>KaTeX</li><li>Plotly</li><li>math.js</li><li>Node test</li><li>GitHub Pages</li>
-            </ul>
+            <ul class="tags"><li>JavaScript</li><li>KaTeX</li><li>Plotly</li><li>math.js</li><li>Node test</li><li>GitHub Pages</li></ul>
             <div class="actions">
               <a class="btn" href="https://labo-ifc.github.io/" target="_blank" rel="noopener">Ouvrir le site</a>
             </div>
           </div>
         </article>
 
-        <article class="project">
-          <div class="project-visual" style="background:#111">
-            <img src="projets/be-skate-logo.png" alt="Logo BE Skate">
-          </div>
+        <article class="project" id="be-skate">
+          <img class="shot" src="projets/be-skate.webp" alt="Présentation de BE Skate" width="1000" height="563" loading="lazy">
           <div class="project-body">
-            <h2>BE Skate <span class="status">En ligne</span></h2>
-            <p class="meta"><span>Application web mobile (PWA)</span><span>Projet personnel</span></p>
-            <p>Une application pour progresser en skate à son rythme et rouler avec ses amis.
-              Pensée d'abord pour le téléphone, elle s'installe en un geste depuis le navigateur.</p>
+            <h3><img class="project-logo" src="projets/be-skate-logo.png" alt="" width="40" height="40">BE Skate</h3>
+            <p class="state">En ligne</p>
+            <p class="kind">Application web mobile (PWA), projet personnel</p>
+            <p>Une application pour progresser en skate à son rythme et rouler avec ses amis. Pensée d'abord pour le téléphone, elle s'installe en un geste depuis le navigateur.</p>
             <ul class="features">
-              <li>Progression sur 97 figures, avec des étapes claires et un niveau pour chacune.</li>
+              <li>Progression sur 97 figures, avec des étapes claires et un niveau pour chacune.</li>
               <li>Routines d'échauffement chronométrées et statistiques.</li>
               <li>Jeu de SKATE entre amis, avec l'app comme arbitre.</li>
               <li>Sessions et événements, messagerie avec notifications.</li>
             </ul>
-            <ul class="tags">
-              <li>React Native</li><li>Expo</li><li>Supabase</li><li>PWA</li><li>Cloudflare Pages</li><li>Jest</li>
-            </ul>
+            <ul class="tags"><li>React Native</li><li>Expo</li><li>Supabase</li><li>PWA</li><li>Cloudflare Pages</li><li>Jest</li></ul>
             <div class="actions">
               <a class="btn" href="https://skateapp.pages.dev/presentation" target="_blank" rel="noopener">Voir la présentation</a>
               <a class="btn secondary" href="https://skateapp.pages.dev/" target="_blank" rel="noopener">Ouvrir l'app</a>
             </div>
           </div>
         </article>
+      </div>
 
-        <article class="project upcoming">
+      <h2>En cours</h2>
+      <div class="projects in-progress">
+        <article class="project" id="wyrmling">
+          <img class="shot" src="projets/wyrmling.webp" alt="Dragon et panneau de soins de wyrmling" width="1000" height="563" loading="lazy">
           <div class="project-body">
-            <p>D'autres projets arrivent bientôt…</p>
+            <h3>wyrmling</h3>
+            <p class="state">Version 0.2.0, téléchargement bientôt disponible</p>
+            <p class="kind">Jeu de bureau pour Linux, Windows et macOS, projet personnel</p>
+            <p>Un petit dragon vit en bas de l'écran, dans une fenêtre transparente. On le nourrit, on joue avec lui, on le couche, et il grandit selon les soins reçus.</p>
+            <ul class="features">
+              <li>Quatre éléments (feu, glace, forêt, orage) et cinq stades, de l'œuf à l'ancien.</li>
+              <li>Une apparence qui dépend de son génome et de la façon dont on s'en occupe.</li>
+              <li>Humeurs, promenades, mini-jeu, et croisement de deux dragons.</li>
+            </ul>
+            <ul class="tags"><li>Godot</li><li>GDScript</li><li>ComfyUI</li></ul>
           </div>
         </article>
-
       </div>
     </div>
   </main>
@@ -141,7 +137,7 @@
   <footer>
     <div class="container">© <span id="year"></span> Kenny Wouters · Liège, Belgique</div>
   </footer>
-  <script src="assets/labo-ifc.js?v=1"></script>
+  <script src="assets/labo-ifc.js?v=2"></script>
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>

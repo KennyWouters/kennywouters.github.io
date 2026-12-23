@@ -2,8 +2,14 @@
 
 Site vitrine personnel, en français et en anglais (`en/`, une traduction par page : modifier les deux). Les consignes détaillées sont dans `CLAUDE.local.md` (non versionné).
 
+## Direction graphique (décidée le 2026-12-23)
+
+- « Plan isométrique » : référence aux plans de tuyauterie, bleu et orange, polices Barlow. L'élément fort est le tracé du parcours (`assets/route.js`) ; le reste demeure sobre. CSS simple, pas de Tailwind (site sans build).
+- Orange : `--second` pour les traits, `--second-text` (plus foncé en thème clair) pour du texte, sinon le contraste est insuffisant.
+- Page Projets : sections « En ligne » et « En cours », capture 16/9 en `.webp` et logo dans `projets/` ; chaque projet est repris dans les aperçus de l'accueil.
+
 ## Carte Labo IFC (projets.html)
 
-- Les puces des matières (`li[data-subject]` dans `ul.features[data-live="labo-ifc"]`) sont remplacées en direct par `assets/labo-ifc.js`, qui lit `https://labo-ifc.github.io/project.json` (généré dans le dépôt `labo-ifc/labo-ifc.github.io` par `scripts/project-summary.js`). Les puces écrites dans le HTML ne servent que de secours si la lecture échoue : les garder à peu près à jour, sans urgence. La dernière puce (sans `data-subject`) reste fixe.
+- Les puces des matières (`li[data-subject]` dans `ul.features[data-live="labo-ifc"]`) sont remplacées en direct par `assets/labo-ifc.js`, qui lit `https://labo-ifc.github.io/project.json` (généré dans le dépôt `labo-ifc/labo-ifc.github.io` par `scripts/project-summary.js`). Les puces écrites dans le HTML ne servent que de secours si la lecture échoue : les garder à peu près à jour, sans urgence. Seuls les noms des outils sont affichés, sans leur résumé.
 
 Sur la page anglaise `en/projects.html`, la carte Labo IFC est une liste fixe (pas de lecture en direct).

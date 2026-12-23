@@ -6,9 +6,7 @@
   var list = document.querySelector('ul.features[data-live="labo-ifc"]');
   if (!list || !window.fetch) return;
 
-  function lowerFirst(s) { return s.charAt(0).toLowerCase() + s.slice(1); }
-
-  // Une puce par matière : « Chimie : Hydrocarbures – le pétrole… ; Autre outil – … »
+  // Une puce par matière : « Chimie : Hydrocarbures, Autre outil »
   function subjectItem(subject) {
     var li = document.createElement("li");
     li.dataset.subject = subject.id;
@@ -16,13 +14,13 @@
     name.textContent = subject.title;
     li.append(name, " : ");
     subject.tools.forEach(function (tool, i) {
-      if (i) li.append(" ; ");
+      if (i) li.append(", ");
       var link = document.createElement("a");
       link.href = tool.url.indexOf(SITE) === 0 ? tool.url : SITE;
       link.target = "_blank";
       link.rel = "noopener";
       link.textContent = tool.title + (tool.beta ? " (bêta)" : "");
-      li.append(link, " – " + lowerFirst(tool.summary));
+      li.append(link);
     });
     return li;
   }
